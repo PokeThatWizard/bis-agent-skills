@@ -1,0 +1,11 @@
+# Local runs and temporary environments
+/local/
+/.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.key
+*.pem
+*.sqlite*
+*.db
